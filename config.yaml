@@ -1,0 +1,89 @@
+# Hybrid Photo Colorization System Configuration
+
+# API Configuration
+api:
+  anthropic_api_key: ${ANTHROPIC_API_KEY}  # Set in .env file
+  replicate_api_key: ${REPLICATE_API_KEY}  # Optional
+
+# Cost Management
+cost_management:
+  daily_budget: 5.00
+  monthly_budget: 25.00
+  alert_threshold: 0.80  # Alert at 80% of budget
+  auto_downgrade: true   # Automatically switch to local-only when budget exceeded
+  cache_duration_days: 30
+
+# Quality Presets
+quality_presets:
+  draft:
+    method: local_only
+    resolution: medium
+    enhancement: false
+    claude_analysis: false
+  standard:
+    method: hybrid
+    resolution: high
+    enhancement: true
+    claude_analysis: true
+  premium:
+    method: cloud_enhanced
+    resolution: ultra
+    enhancement: true
+    claude_analysis: true
+    post_processing: advanced
+
+# Processing Settings
+processing:
+  max_image_size: 2048  # Max dimension before resizing
+  jpeg_quality: 95
+  batch_size: 10
+  use_gpu: true
+  threads: 4
+
+# Claude Vision Settings
+claude_vision:
+  model: claude-3-5-sonnet-20241022
+  max_tokens: 1024
+  temperature: 0.7
+  analysis_prompt_template: |
+    Analyze this black and white photograph for accurate colorization.
+
+    Please identify:
+    1. Historical period (decade/era) based on clothing, architecture, vehicles
+    2. Setting (indoor/outdoor, urban/rural, season)
+    3. Key objects and their likely colors (consider historical accuracy)
+    4. Skin tones and ethnicities
+    5. Lighting conditions and atmosphere
+    6. Any text or signage that provides context
+
+    Provide specific color recommendations for major elements in RGB values.
+
+# Business Features
+business:
+  watermark_enabled: false
+  watermark_text: "© Blooming Tree Financials"
+  watermark_position: bottom_right
+  watermark_opacity: 0.3
+  client_folders: true
+  billing_integration: true
+  export_metadata: true
+
+# Cache Settings
+cache:
+  enabled: true
+  directory: ./cache
+  max_size_gb: 5
+  compression: true
+
+# Output Settings
+output:
+  default_format: jpg
+  include_metadata: true
+  save_original: true
+  comparison_image: true  # Side-by-side before/after
+
+# Logging
+logging:
+  level: INFO
+  file: ./logs/colorizer.log
+  console: true

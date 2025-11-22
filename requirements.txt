@@ -1,0 +1,33 @@
+# Core ML and Image Processing
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# DeOldify for local colorization
+deoldify>=1.0.0
+fastai>=2.7.0
+
+# Claude Vision API
+anthropic>=0.18.0
+
+# CLI and Progress
+click>=8.1.0
+tqdm>=4.66.0
+colorama>=0.4.6
+
+# Data Management
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Caching and Storage
+diskcache>=5.6.0
+
+# Optional API Fallbacks
+replicate>=0.15.0
+huggingface-hub>=0.20.0
+
+# Business Features
+Jinja2>=3.1.0  # For report templates
+qrcode>=7.4.0  # For watermarking options

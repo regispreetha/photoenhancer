@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+venv.bak/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project Specific
+cache/
+models/*.pth
+models/*.pkl
+output/
+input/
+projects/
+logs/
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Cache
+*.cache
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data files (don't commit client photos)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.tif
+
+# Except example/demo images if you have any
+!docs/images/*.jpg
+!docs/images/*.png
+
+# Reports
+reports/*.txt
+reports/*.csv
+
+# Jupyter Notebooks (if used for development)
+.ipynb_checkpoints/
+*.ipynb
+
+# Cost tracking data (contains sensitive info)
+cache/cost_tracking.json
+
+# Metadata
+batch_metadata.json
